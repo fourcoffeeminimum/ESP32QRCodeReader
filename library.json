@@ -3,20 +3,15 @@
   "version": "1.1.0",
   "description": "A library to read QR Codes using an ESP32 with a camera module",
   "keywords": "qrcode, esp32, camera",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/alvarowolfx/ESP32QRCodeReader"
+  "srcDir": "src",
+  "build": {
+    "flags": [
+      "-I src",
+      "-I src/quirc",
+      "-DQUIRC_DEBUG"
+    ]
   },
-  "authors": [
-    {
-      "name": "Alvaro Viebrantz",
-      "email": "alvarowolfx@gmail.com",
-      "url": "https://github.com/alvarowolfx",
-      "maintainer": true
-    }
-  ],
   "license": "MIT",
-  "homepage": "https://github.com/alvarowolfx/ESP32QRCodeReader",
   "frameworks": "arduino",
   "platforms": "espressif32"
 }
